@@ -1,0 +1,634 @@
+{
+  "courses": [
+    {
+      "id": "btech_cse",
+      "name": "B.Tech / B.E. (Computer Science & IT)",
+      "short_name": "B.Tech CSE / IT",
+      "category": "Engineering & Tech",
+      "specializations": [
+        "Computer Science & Engineering",
+        "Information Technology",
+        "AI & Machine Learning",
+        "Data Science",
+        "Cybersecurity"
+      ],
+      "jobs": [
+        {
+          "title": "Software Development Engineer (SDE)",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹6 – ₹24 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Python", "Java", "C++", "Data Structures", "Algorithms", "SQL", "Git"],
+          "exams_or_path": "Campus Placement, Off-Campus Coding Tests, LeetCode/DSA Interviews",
+          "description": "Design, build, and maintain scalable backend services, web platforms, and distributed systems."
+        },
+        {
+          "title": "Data Analyst / Data Scientist",
+          "sector": "Consulting & Analytics",
+          "salary_range_inr": "₹5 – ₹18 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Python", "SQL", "Power BI", "Tableau", "Statistics", "Machine Learning"],
+          "exams_or_path": "Analytics Case Studies, Campus Drives, Kaggle Portfolio",
+          "description": "Analyze business datasets, build predictive models, and create dashboards for decision-making."
+        },
+        {
+          "title": "Cloud & DevOps Engineer",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹6 – ₹20 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["AWS", "Azure", "Docker", "Kubernetes", "Linux", "CI/CD", "Terraform"],
+          "exams_or_path": "AWS/Azure Certifications, Technical Interviews",
+          "description": "Automate infrastructure, manage cloud deployments, and ensure high availability of applications."
+        },
+        {
+          "title": "Scientist / Engineer 'SC' (Computer Science)",
+          "sector": "PSU / Government",
+          "salary_range_inr": "₹10 – ₹14 LPA (7th CPC Level 10)",
+          "experience_levels": ["Fresher", "1-3 Years"],
+          "required_skills": ["C", "C++", "Operating Systems", "Computer Networks", "DBMS", "Algorithms"],
+          "exams_or_path": "ISRO ICRB Exam, GATE CS, NIC Scientist-B, DRDO RAC",
+          "description": "Work on mission-critical software, satellite data processing, defense systems, and e-governance."
+        },
+        {
+          "title": "Cybersecurity Analyst",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹5 – ₹16 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Networking", "Linux", "SIEM", "Ethical Hacking", "OWASP", "Python"],
+          "exams_or_path": "CEH / CompTIA Security+, SOC Analyst Assessments",
+          "description": "Monitor security incidents, perform vulnerability assessments, and protect enterprise systems."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "TCS (Tata Consultancy Services)",
+          "type": "IT Services",
+          "hiring_roles": ["Assistant System Engineer", "Digital / Prime Developer", "Cloud Engineer"],
+          "locations": ["Bengaluru", "Hyderabad", "Pune", "Chennai", "Mumbai", "Noida"],
+          "hiring_mode": "TCS NQT / CodeVita / Campus",
+          "website": "https://www.tcs.com/careers"
+        },
+        {
+          "name": "Infosys",
+          "type": "IT Services",
+          "hiring_roles": ["Systems Engineer", "Specialist Programmer", "Digital Specialist Engineer"],
+          "locations": ["Bengaluru", "Mysuru", "Pune", "Hyderabad", "Chennai"],
+          "hiring_mode": "InfyTQ / HackWithInfy / Campus",
+          "website": "https://www.infosys.com/careers"
+        },
+        {
+          "name": "Google India / Microsoft India / Amazon",
+          "type": "MNC / Product",
+          "hiring_roles": ["Software Development Engineer", "Cloud Support Associate", "Data Scientist"],
+          "locations": ["Bengaluru", "Hyderabad", "Gurugram", "Pune"],
+          "hiring_mode": "Campus / Off-Campus Online Assessment + DSA",
+          "website": "https://careers.google.com"
+        },
+        {
+          "name": "ISRO & DRDO & NIC",
+          "type": "PSU / Government",
+          "hiring_roles": ["Scientist / Engineer 'SC'", "Scientist 'B'"],
+          "locations": ["Bengaluru", "Hyderabad", "Thiruvananthapuram", "New Delhi", "Pan-India"],
+          "hiring_mode": "GATE CS / ISRO ICRB / NIC Exam",
+          "website": "https://www.isro.gov.in/Careers.html"
+        },
+        {
+          "name": "Flipkart / Swiggy / Razorpay / Zomato",
+          "type": "Startup / Unicorn",
+          "hiring_roles": ["SDE-1", "Backend Engineer", "Data Analyst"],
+          "locations": ["Bengaluru", "Gurugram", "Mumbai"],
+          "hiring_mode": "Campus / Hackathons / Direct Careers Portal",
+          "website": "https://www.flipkartcareers.com"
+        }
+      ]
+    },
+    {
+      "id": "btech_ece",
+      "name": "B.Tech / B.E. (Electronics & Communication)",
+      "short_name": "B.Tech ECE",
+      "category": "Engineering & Tech",
+      "specializations": [
+        "VLSI & Embedded Systems",
+        "Telecommunications",
+        "Signal Processing",
+        "IoT & Robotics"
+      ],
+      "jobs": [
+        {
+          "title": "VLSI Design / Verification Engineer",
+          "sector": "Core Engineering",
+          "salary_range_inr": "₹8 – ₹22 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Verilog", "SystemVerilog", "UVM", "Digital Electronics", "CMOS", "Static Timing Analysis"],
+          "exams_or_path": "Campus Placement (Core), GATE ECE + M.Tech / Direct Semiconductor Drives",
+          "description": "Design, simulate, and verify integrated circuits, SoCs, and ASICs for semiconductor companies."
+        },
+        {
+          "title": "Embedded Systems Engineer",
+          "sector": "Core Engineering",
+          "salary_range_inr": "₹5 – ₹15 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Embedded C", "C++", "RTOS", "Microcontrollers", "SPI/I2C/UART", "Linux"],
+          "exams_or_path": "Hardware/Firmware Technical Interviews, IoT Projects",
+          "description": "Develop firmware and low-level drivers for automotive, consumer electronics, and industrial IoT."
+        },
+        {
+          "title": "PSU Executive / Graduate Engineer Trainee (ECE)",
+          "sector": "PSU / Government",
+          "salary_range_inr": "₹9 – ₹15 LPA",
+          "experience_levels": ["Fresher", "1-3 Years"],
+          "required_skills": ["Analog & Digital Circuits", "Signals & Systems", "Communication Systems", "Control Systems"],
+          "exams_or_path": "GATE ECE, BEL Probationary Engineer Exam, AAI ATC Exam",
+          "description": "Manage defense electronics, radar/telecom infrastructure, and air traffic communication systems."
+        },
+        {
+          "title": "Telecom & 5G Network Engineer",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹4.5 – ₹12 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["5G/LTE", "RF Planning", "Networking", "CCNA", "Python"],
+          "exams_or_path": "Campus Placement, Telecom Operator Assessments",
+          "description": "Plan, optimize, and troubleshoot cellular, fiber-optic, and enterprise telecom networks."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "Qualcomm / Intel / Texas Instruments / AMD",
+          "type": "MNC / Product",
+          "hiring_roles": ["VLSI Engineer", "Hardware Verification Engineer", "Embedded Firmware Engineer"],
+          "locations": ["Bengaluru", "Hyderabad", "Noida"],
+          "hiring_mode": "Campus / GATE + M.Tech / Direct Portal",
+          "website": "https://www.qualcomm.com/company/careers"
+        },
+        {
+          "name": "BEL (Bharat Electronics Limited)",
+          "type": "PSU / Government",
+          "hiring_roles": ["Probationary Engineer", "Trainee Engineer"],
+          "locations": ["Bengaluru", "Ghaziabad", "Pune", "Machilipatnam"],
+          "hiring_mode": "GATE / BEL Written Test + Interview",
+          "website": "https://bel-india.in/careers"
+        },
+        {
+          "name": "Airports Authority of India (AAI) & BSNL",
+          "type": "PSU / Government",
+          "hiring_roles": ["Junior Executive (ATC / Electronics)", "Management Trainee"],
+          "locations": ["Pan-India"],
+          "hiring_mode": "AAI ATC Exam / GATE",
+          "website": "https://www.aai.aero/en/careers"
+        },
+        {
+          "name": "Bosch / Continental / Tata Elxsi",
+          "type": "Core / Manufacturing",
+          "hiring_roles": ["Embedded Software Engineer", "ADAS Engineer", "Autosar Developer"],
+          "locations": ["Bengaluru", "Pune", "Coimbatore", "Thiruvananthapuram"],
+          "hiring_mode": "Campus / Lateral Hiring",
+          "website": "https://www.bosch.in/careers"
+        },
+        {
+          "name": "Reliance Jio / Airtel / Ericsson",
+          "type": "Private / IT",
+          "hiring_roles": ["Graduate Engineer Trainee (Network)", "RF Engineer", "5G Core Engineer"],
+          "locations": ["Mumbai", "Gurugram", "Bengaluru", "Pan-India"],
+          "hiring_mode": "Campus / Direct Careers Portal",
+          "website": "https://careers.jio.com"
+        }
+      ]
+    },
+    {
+      "id": "btech_core",
+      "name": "B.Tech / B.E. (Mechanical / Civil / Electrical)",
+      "short_name": "B.Tech Mech / Civil / EEE",
+      "category": "Engineering & Tech",
+      "specializations": [
+        "Mechanical Engineering",
+        "Civil & Structural Engineering",
+        "Electrical & Electronics (EEE)",
+        "Automobile & Mechatronics"
+      ],
+      "jobs": [
+        {
+          "title": "Graduate Engineer Trainee (PSU / Core)",
+          "sector": "PSU / Government",
+          "salary_range_inr": "₹10 – ₹17 LPA",
+          "experience_levels": ["Fresher", "1-3 Years"],
+          "required_skills": ["Thermodynamics", "Strength of Materials", "Power Systems", "Fluid Mechanics", "Electrical Machines"],
+          "exams_or_path": "GATE (ME/CE/EE), UPSC IES (Engineering Services)",
+          "description": "Operate and maintain power plants, refineries, highways, and heavy engineering projects."
+        },
+        {
+          "title": "Design & CAD / CAE Engineer",
+          "sector": "Core Engineering",
+          "salary_range_inr": "₹4 – ₹12 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["AutoCAD", "SolidWorks", "CATIA", "ANSYS", "GD&T", "STAAD.Pro"],
+          "exams_or_path": "Core Campus Drives, CAD Design Portfolio",
+          "description": "Create 3D mechanical assemblies, structural models, and run stress/thermal simulations."
+        },
+        {
+          "title": "Site / Project Execution Engineer",
+          "sector": "Core Engineering",
+          "salary_range_inr": "₹3.8 – ₹10 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Project Planning", "MS Project", "AutoCAD", "Quality Control", "Safety Standards"],
+          "exams_or_path": "Campus Placement, Construction & Infra Hiring Drives",
+          "description": "Supervise civil construction, MEP installations, or plant commissioning on site."
+        },
+        {
+          "title": "EV & Powertrain Engineer",
+          "sector": "Core Engineering",
+          "salary_range_inr": "₹5.5 – ₹14 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["MATLAB", "Simulink", "Battery Management", "Power Electronics", "CAD"],
+          "exams_or_path": "EV Campus Drives, Automotive Technical Interviews",
+          "description": "Develop electric vehicle drivetrains, battery thermal systems, and motor controllers."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "NTPC / ONGC / IOCL / BHEL / PowerGrid",
+          "type": "PSU / Government",
+          "hiring_roles": ["Executive Trainee", "Graduate Engineer Trainee", "Assistant Executive Engineer"],
+          "locations": ["Pan-India"],
+          "hiring_mode": "GATE Score + Group Discussion / Interview",
+          "website": "https://careers.ntpc.co.in"
+        },
+        {
+          "name": "Larsen & Toubro (L&T)",
+          "type": "Core / Manufacturing",
+          "hiring_roles": ["Graduate Engineer Trainee (GET)", "Planning Engineer", "Site Engineer"],
+          "locations": ["Mumbai", "Chennai", "Vadodara", "Pan-India"],
+          "hiring_mode": "L&T Campus Build India / GET Test",
+          "website": "https://www.larsentoubro.com/corporate/careers"
+        },
+        {
+          "name": "Tata Motors / Mahindra / Ashok Leyland",
+          "type": "Core / Manufacturing",
+          "hiring_roles": ["GET (R&D / Manufacturing)", "EV Powertrain Engineer", "Quality Engineer"],
+          "locations": ["Pune", "Jamshedpur", "Chennai", "Nashik"],
+          "hiring_mode": "Campus Placement / Off-Campus GET Drives",
+          "website": "https://www.tatamotors.com/careers"
+        },
+        {
+          "name": "Indian Railways (IRMS) & CPWD",
+          "type": "PSU / Government",
+          "hiring_roles": ["Assistant Executive Engineer", "Junior Engineer"],
+          "locations": ["Pan-India"],
+          "hiring_mode": "UPSC ESE / SSC JE / RRB JE",
+          "website": "https://upsc.gov.in"
+        }
+      ]
+    },
+    {
+      "id": "bca_mca",
+      "name": "BCA / B.Sc (CS/IT) / MCA",
+      "short_name": "BCA / B.Sc CS / MCA",
+      "category": "Engineering & Tech",
+      "specializations": [
+        "Computer Applications",
+        "Web & Mobile Development",
+        "Software Testing & QA",
+        "Cloud Support"
+      ],
+      "jobs": [
+        {
+          "title": "Full-Stack / Frontend Web Developer",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹3.5 – ₹12 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["HTML", "CSS", "JavaScript", "React", "Node.js", "Python", "SQL"],
+          "exams_or_path": "GitHub Portfolio, Campus / Off-Campus Drives",
+          "description": "Build responsive web interfaces and REST APIs for startups and enterprise clients."
+        },
+        {
+          "title": "QA / Automation Test Engineer",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹3.5 – ₹10 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Selenium", "Java", "Python", "API Testing", "Postman", "Manual Testing"],
+          "exams_or_path": "ISTQB Certification, IT Services Placement",
+          "description": "Write automated test scripts and ensure bug-free software releases."
+        },
+        {
+          "title": "IT Support / Cloud Associate",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹3 – ₹8 LPA",
+          "experience_levels": ["Fresher", "1-3 Years"],
+          "required_skills": ["Linux", "Windows Server", "Networking", "AWS", "Troubleshooting", "SQL"],
+          "exams_or_path": "TCS Smart Hiring, Wipro WILP, Direct IT Drives",
+          "description": "Manage enterprise IT infrastructure, cloud tickets, and production monitoring."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "TCS (Smart Hiring / Ignite)",
+          "type": "IT Services",
+          "hiring_roles": ["Trainee Software Engineer", "IT Analyst"],
+          "locations": ["Mumbai", "Pune", "Bengaluru", "Kolkata", "Chennai"],
+          "hiring_mode": "TCS Smart Hiring / NQT",
+          "website": "https://www.tcs.com/careers"
+        },
+        {
+          "name": "Wipro (WILP) & HCLTech",
+          "type": "IT Services",
+          "hiring_roles": ["Scholar Trainee", "Software Developer", "Support Engineer"],
+          "locations": ["Noida", "Bengaluru", "Chennai", "Hyderabad"],
+          "hiring_mode": "Wipro WILP / HCL TechBee & Campus",
+          "website": "https://careers.wipro.com"
+        },
+        {
+          "name": "Accenture & Cognizant",
+          "type": "IT Services",
+          "hiring_roles": ["Associate Software Engineer", "Programmer Analyst Trainee"],
+          "locations": ["Bengaluru", "Pune", "Hyderabad", "Gurugram"],
+          "hiring_mode": "Off-Campus Assessment + Interview",
+          "website": "https://www.accenture.com/in-en/careers"
+        },
+        {
+          "name": "Zoho Corporation",
+          "type": "MNC / Product",
+          "hiring_roles": ["Software Developer", "QA Engineer", "Technical Support"],
+          "locations": ["Chennai", "Tenkasi", "Coimbatore"],
+          "hiring_mode": "Zoho Off-Campus Coding Test (No strict degree barrier)",
+          "website": "https://www.zoho.com/careers"
+        }
+      ]
+    },
+    {
+      "id": "commerce_mba",
+      "name": "B.Com / BBA / MBA (Finance & Management)",
+      "short_name": "B.Com / BBA / MBA",
+      "category": "Commerce & Management",
+      "specializations": [
+        "Accounting & Taxation",
+        "Finance & Banking",
+        "Marketing & Sales",
+        "Human Resources",
+        "Business Analytics"
+      ],
+      "jobs": [
+        {
+          "title": "Financial & Audit Analyst",
+          "sector": "Banking & Finance",
+          "salary_range_inr": "₹4 – ₹14 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Excel", "Financial Modeling", "Accounting", "Tally", "GST", "Power BI"],
+          "exams_or_path": "Big 4 Campus / Off-Campus, CA/CFA/MBA Advantage",
+          "description": "Perform financial statement analysis, statutory audits, tax compliance, and valuation."
+        },
+        {
+          "title": "Bank Probationary Officer (PO) / Specialist Officer",
+          "sector": "Banking & Finance",
+          "salary_range_inr": "₹7 – ₹13 LPA",
+          "experience_levels": ["Fresher", "1-3 Years"],
+          "required_skills": ["Quantitative Aptitude", "Reasoning", "Banking Awareness", "Financial Management"],
+          "exams_or_path": "IBPS PO, SBI PO, RBI Grade B, SEBI Grade A",
+          "description": "Manage retail/corporate banking operations, credit underwriting, and branch leadership."
+        },
+        {
+          "title": "Business Analyst / Management Consultant",
+          "sector": "Consulting & Analytics",
+          "salary_range_inr": "₹6 – ₹22 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["SQL", "Excel", "Problem Solving", "Case Studies", "Communication", "Tableau"],
+          "exams_or_path": "MBA Campus Placement, Case Study Interviews",
+          "description": "Partner with business stakeholders to optimize processes, pricing, and growth strategy."
+        },
+        {
+          "title": "Digital Marketing & Brand Manager",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹4 – ₹14 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["SEO/SEM", "Performance Marketing", "Google Analytics", "Content Strategy", "CRM"],
+          "exams_or_path": "Portfolio + Marketing Case Rounds",
+          "description": "Lead customer acquisition campaigns, brand positioning, and social/search marketing."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "Deloitte / EY / KPMG / PwC (Big 4)",
+          "type": "MNC / Product",
+          "hiring_roles": ["Audit Associate", "Tax Consultant", "Risk Advisory Analyst", "Business Analyst"],
+          "locations": ["Mumbai", "Bengaluru", "Gurugram", "Hyderabad", "Kolkata"],
+          "hiring_mode": "Campus Placement / Off-Campus Careers Portal",
+          "website": "https://www2.deloitte.com/in/en/careers.html"
+        },
+        {
+          "name": "State Bank of India (SBI) & Public Sector Banks",
+          "type": "Banking & FinTech",
+          "hiring_roles": ["Probationary Officer (PO)", "Junior Associate", "Specialist Officer"],
+          "locations": ["Pan-India"],
+          "hiring_mode": "SBI PO / IBPS PO / IBPS Clerk Exams",
+          "website": "https://sbi.co.in/web/careers"
+        },
+        {
+          "name": "Reserve Bank of India (RBI) & SEBI",
+          "type": "PSU / Government",
+          "hiring_roles": ["RBI Grade B Officer", "SEBI Grade A Officer"],
+          "locations": ["Mumbai", "New Delhi", "Regional Offices"],
+          "hiring_mode": "RBI Grade B / SEBI Grade A Competitive Exams",
+          "website": "https://opportunities.rbi.org.in"
+        },
+        {
+          "name": "HDFC Bank / ICICI Bank / Goldman Sachs / JPMorgan",
+          "type": "Banking & FinTech",
+          "hiring_roles": ["Management Trainee", "Relationship Manager", "Investment Banking Analyst"],
+          "locations": ["Mumbai", "Bengaluru", "Hyderabad", "Pune"],
+          "hiring_mode": "Campus / Future Bankers Program / Direct Portal",
+          "website": "https://www.hdfcbank.com/personal/about-us/careers"
+        }
+      ]
+    },
+    {
+      "id": "pharma_bio",
+      "name": "MBBS / B.Pharm / B.Sc Nursing / Life Sciences",
+      "short_name": "Medical / Pharma / Biotech",
+      "category": "Science & Healthcare",
+      "specializations": [
+        "Medicine (MBBS)",
+        "Pharmacy (B.Pharm / M.Pharm)",
+        "Biotechnology & Microbiology",
+        "Nursing & Allied Health"
+      ],
+      "jobs": [
+        {
+          "title": "Clinical Research Associate / Pharmacovigilance",
+          "sector": "Healthcare & Pharma",
+          "salary_range_inr": "₹3.5 – ₹10 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Clinical Trials", "ICH-GCP", "Medical Coding", "Drug Safety", "Regulatory Affairs"],
+          "exams_or_path": "Pharma Campus Drives, Clinical Research Certifications",
+          "description": "Monitor clinical trials, ensure regulatory compliance, and track drug safety data."
+        },
+        {
+          "title": "Medical Officer / Resident Doctor",
+          "sector": "Healthcare & Pharma",
+          "salary_range_inr": "₹7 – ₹18 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Clinical Diagnosis", "Patient Care", "Emergency Medicine", "MCI/NMC Registration"],
+          "exams_or_path": "UPSC CMS, State PSC Medical Officer, Hospital Interviews",
+          "description": "Provide clinical care, emergency triage, and outpatient/inpatient management."
+        },
+        {
+          "title": "Quality Control / R&D Formulation Scientist",
+          "sector": "Healthcare & Pharma",
+          "salary_range_inr": "₹3.5 – ₹11 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["HPLC", "GMP", "Quality Assurance", "Formulation", "Microbiology"],
+          "exams_or_path": "GPAT + M.Pharm / Direct Pharma Plant Hiring",
+          "description": "Test pharmaceutical batches, ensure GMP compliance, and develop new drug formulations."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "Sun Pharma / Cipla / Dr. Reddy's / Biocon",
+          "type": "Healthcare / Pharma",
+          "hiring_roles": ["QA/QC Chemist", "R&D Scientist", "Regulatory Affairs Executive", "Medical Representative"],
+          "locations": ["Hyderabad", "Ahmedabad", "Mumbai", "Bengaluru", "Baddi"],
+          "hiring_mode": "Campus / Walk-in Drives / Careers Portal",
+          "website": "https://sunpharma.com/careers"
+        },
+        {
+          "name": "IQVIA / Parexel / Syneos Health",
+          "type": "Healthcare / Pharma",
+          "hiring_roles": ["Clinical Research Associate", "Drug Safety Associate", "Medical Writer"],
+          "locations": ["Bengaluru", "Hyderabad", "Mumbai", "Pune"],
+          "hiring_mode": "Direct Portal / Life Sciences Hiring",
+          "website": "https://jobs.iqvia.com"
+        },
+        {
+          "name": "AIIMS / Apollo Hospitals / Fortis / ESIC",
+          "type": "Healthcare / Pharma",
+          "hiring_roles": ["Junior Resident", "Medical Officer", "Staff Nurse", "Clinical Pharmacist"],
+          "locations": ["New Delhi", "Chennai", "Hyderabad", "Pan-India"],
+          "hiring_mode": "UPSC CMS / AIIMS NORCET / Hospital Recruitment",
+          "website": "https://www.apollohospitals.com/careers"
+        }
+      ]
+    },
+    {
+      "id": "arts_govt",
+      "name": "B.A. / M.A. / B.Sc (Humanities, Economics & General)",
+      "short_name": "B.A. / B.Sc / Humanities",
+      "category": "Arts & Civil Services",
+      "specializations": [
+        "Economics & Public Policy",
+        "English / Journalism / Mass Comm",
+        "Political Science / History",
+        "Psychology & HR"
+      ],
+      "jobs": [
+        {
+          "title": "Civil Services & Central Govt Officer",
+          "sector": "PSU / Government",
+          "salary_range_inr": "₹6 – ₹15 LPA",
+          "experience_levels": ["Fresher", "1-3 Years"],
+          "required_skills": ["General Studies", "Quantitative Aptitude", "Essay Writing", "Current Affairs", "Reasoning"],
+          "exams_or_path": "UPSC CSE, SSC CGL, State PSC (UPPSC/BPSC/MPSC/TNPSC)",
+          "description": "Serve in administrative, revenue, audit, and policy roles in Central and State Governments."
+        },
+        {
+          "title": "Public Policy & Economic Research Analyst",
+          "sector": "Consulting & Analytics",
+          "salary_range_inr": "₹5 – ₹14 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Economics", "Stata/R", "Excel", "Policy Writing", "Data Interpretation"],
+          "exams_or_path": "Think-Tank Fellowships, Consulting Interviews",
+          "description": "Research economic trends, evaluate government schemes, and author policy briefs."
+        },
+        {
+          "title": "Content Strategist / Technical Writer",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹4 – ₹12 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Copywriting", "SEO", "Documentation", "Research", "Editing"],
+          "exams_or_path": "Writing Portfolio + Assignment",
+          "description": "Create product documentation, editorial content, and UX copy for tech and media companies."
+        },
+        {
+          "title": "HR & Talent Acquisition Specialist",
+          "sector": "Private / IT",
+          "salary_range_inr": "₹3.5 – ₹10 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["Recruitment", "Communication", "LinkedIn Hiring", "Employee Engagement", "Excel"],
+          "exams_or_path": "Campus Placement / HR Internships",
+          "description": "Manage end-to-end hiring, onboarding, and employee relations."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "Central Ministries & Income Tax / Customs (SSC CGL / UPSC)",
+          "type": "PSU / Government",
+          "hiring_roles": ["IAS / IPS / IFS", "Assistant Section Officer", "Income Tax Inspector"],
+          "locations": ["New Delhi", "Pan-India"],
+          "hiring_mode": "UPSC CSE / SSC CGL",
+          "website": "https://ssc.gov.in"
+        },
+        {
+          "name": "NITI Aayog / RBI Research / KPMG Policy Advisory",
+          "type": "PSU / Government",
+          "hiring_roles": ["Young Professional", "Research Associate", "Policy Analyst"],
+          "locations": ["New Delhi", "Mumbai", "Bengaluru"],
+          "hiring_mode": "Fellowship / Direct Application",
+          "website": "https://www.niti.gov.in/career"
+        },
+        {
+          "name": "Times Internet / The Hindu / Zoho / Freshworks",
+          "type": "Private / IT",
+          "hiring_roles": ["Content Writer", "Technical Writer", "Editorial Associate"],
+          "locations": ["Noida", "Chennai", "Bengaluru", "Mumbai"],
+          "hiring_mode": "Portfolio + Writing Test",
+          "website": "https://www.freshworks.com/company/careers"
+        }
+      ]
+    },
+    {
+      "id": "diploma_iti",
+      "name": "Diploma / Polytechnic / ITI",
+      "short_name": "Diploma / ITI",
+      "category": "Diploma & Vocational",
+      "specializations": [
+        "Diploma in Mechanical / Electrical / Civil",
+        "Diploma in Computer / Electronics",
+        "ITI Fitter / Electrician / Welder"
+      ],
+      "jobs": [
+        {
+          "title": "Junior Engineer (JE) – Govt & Railways",
+          "sector": "PSU / Government",
+          "salary_range_inr": "₹4.5 – ₹8.5 LPA",
+          "experience_levels": ["Fresher", "1-3 Years"],
+          "required_skills": ["Core Engineering Basics", "AutoCAD", "Estimation", "Maintenance"],
+          "exams_or_path": "SSC JE, RRB JE, State Electricity Board JE",
+          "description": "Supervise technical maintenance, railway signaling/tracks, and public works."
+        },
+        {
+          "title": "Plant Operations & Maintenance Technician",
+          "sector": "Core Engineering",
+          "salary_range_inr": "₹2.5 – ₹6 LPA",
+          "experience_levels": ["Fresher", "1-3 Years", "3+ Years"],
+          "required_skills": ["CNC", "PLC", "Electrical Wiring", "Preventive Maintenance", "Safety"],
+          "exams_or_path": "Apprenticeship (NAPS/NATS), Campus / Walk-in Drives",
+          "description": "Operate industrial machinery, troubleshoot PLC panels, and maintain factory lines."
+        }
+      ],
+      "organizations": [
+        {
+          "name": "Indian Railways (RRB) & Metro Rail Corporations",
+          "type": "PSU / Government",
+          "hiring_roles": ["Junior Engineer (JE)", "Technician Grade III", "Station Controller"],
+          "locations": ["Pan-India"],
+          "hiring_mode": "RRB JE / RRB ALP / Metro Exams",
+          "website": "https://www.rrbcdg.gov.in"
+        },
+        {
+          "name": "Maruti Suzuki / Tata Steel / Hero MotoCorp / Siemens",
+          "type": "Core / Manufacturing",
+          "hiring_roles": ["Diploma Engineer Trainee (DET)", "Apprentice", "Maintenance Technician"],
+          "locations": ["Gurugram", "Manesar", "Jamshedpur", "Pune", "Chennai"],
+          "hiring_mode": "Campus / NATS Apprenticeship / Direct Test",
+          "website": "https://www.marutisuzuki.com/corporate/careers"
+        }
+      ]
+    }
+  ]
+}

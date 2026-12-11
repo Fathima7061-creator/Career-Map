@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerPath India — Clickable Prototype</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --background: #f1f5f9;
+      --foreground: #0f172a;
+      --card: #ffffff;
+      --card-border: #e2e8f0;
+      --border: #cbd5e1;
+      --content: #f8fafc;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --secondary: #dbeafe;
+      --secondary-foreground: #1e40af;
+      --muted-foreground: #475569;
+      --success: #059669;
+      --warning: #d97706;
+      --error: #dc2626;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 min-h-screen">
+  <!-- Header -->
+  <header class="border-b border-[var(--border)] bg-[var(--card)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="space-y-1">
+        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+          Interactive Prototype &bull; CareerPath India
+        </div>
+        <h1 class="text-lg sm:text-xl font-bold tracking-tight">Education to Jobs &amp; Hiring Organizations</h1>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <span class="text-[var(--muted-foreground)] font-medium">Quick Try:</span>
+        <button type="button" data-sample="btech_cse" class="px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] font-semibold cursor-pointer">B.Tech CSE</button>
+        <button type="button" data-sample="commerce_mba" class="px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] font-semibold cursor-pointer">B.Com / MBA</button>
+        <button type="button" data-sample="btech_ece" class="px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] font-semibold cursor-pointer">B.Tech ECE</button>
+        <button type="button" data-sample="pharma" class="px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] font-semibold cursor-pointer">B.Pharm</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+    <!-- Left Column: Education & Profile Form -->
+    <aside class="lg:col-span-4 bg-[var(--card)] border border-[var(--card-border)] rounded-xl p-4 sm:p-5 space-y-4">
+      <div class="flex items-center justify-between border-b border-[var(--border)] pb-3">
+        <h2 class="text-base font-bold">Your Education &amp; Profile</h2>
+        <button type="button" id="resetBtn" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">Reset</button>
+      </div>
+
+      <form id="profileForm" class="space-y-3.5 text-sm">
+        <div>
+          <label for="name" class="block text-xs font-semibold mb-1">Your Name <span class="text-[var(--muted-foreground)] font-normal">(optional)</span></label>
+          <input id="name" type="text" placeholder="e.g. Aarav Sharma" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm focus:outline-none focus:border-[var(--primary)]" />
+        </div>
+
+        <div>
+          <label for="courseId" class="block text-xs font-semibold mb-1">Course / Degree Studied <span class="text-[var(--error)]">*</span></label>
+          <select id="courseId" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm focus:outline-none focus:border-[var(--primary)]">
+            <option value="">-- Select your course --</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="specialization" class="block text-xs font-semibold mb-1">Specialization / Stream</label>
+          <select id="specialization" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm focus:outline-none focus:border-[var(--primary)]">
+            <option value="">-- Any specialization --</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="gradYear" class="block text-xs font-semibold mb-1">Graduation Year</label>
+            <select id="gradYear" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm">
+              <option value="2026">2026</option>
+              <option value="2027">2027</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+            </select>
+          </div>
+          <div>
+            <label for="cgpa" class="block text-xs font-semibold mb-1">CGPA / %</label>
+            <input id="cgpa" type="text" placeholder="e.g. 8.4 CGPA" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="experience" class="block text-xs font-semibold mb-1">Experience</label>
+            <select id="experience" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm">
+              <option value="Fresher">Fresher (0 Yrs)</option>
+              <option value="1-3 Years">1–3 Years</option>
+              <option value="3+ Years">3+ Years</option>
+            </select>
+          </div>
+          <div>
+            <label for="sector" class="block text-xs font-semibold mb-1">Preferred Sector</label>
+            <select id="sector" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm">
+              <option value="All">All Sectors</option>
+              <option value="Private / IT">Private / IT</option>
+              <option value="PSU / Government">PSU / Government</option>
+              <option value="Banking & Finance">Banking &amp; Finance</option>
+              <option value="Core Engineering">Core Engineering</option>
+              <option value="Healthcare & Pharma">Healthcare &amp; Pharma</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="skills" class="block text-xs font-semibold mb-1">Skills <span class="text-[var(--muted-foreground)] font-normal">(comma-separated)</span></label>
+          <input id="skills" type="text" placeholder="e.g. Python, SQL, Excel" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm" />
+          <div id="skillChips" class="flex flex-wrap gap-1.5 mt-2">
+            <button type="button" data-skill="Python" class="chip px-2.5 py-1 rounded-full text-xs border border-[var(--border)] bg-[var(--content)] cursor-pointer">+ Python</button>
+            <button type="button" data-skill="SQL" class="chip px-2.5 py-1 rounded-full text-xs border border-[var(--border)] bg-[var(--content)] cursor-pointer">+ SQL</button>
+            <button type="button" data-skill="Java" class="chip px-2.5 py-1 rounded-full text-xs border border-[var(--border)] bg-[var(--content)] cursor-pointer">+ Java</button>
+            <button type="button" data-skill="Excel" class="chip px-2.5 py-1 rounded-full text-xs border border-[var(--border)] bg-[var(--content)] cursor-pointer">+ Excel</button>
+            <button type="button" data-skill="AutoCAD" class="chip px-2.5 py-1 rounded-full text-xs border border-[var(--border)] bg-[var(--content)] cursor-pointer">+ AutoCAD</button>
+            <button type="button" data-skill="Embedded C" class="chip px-2.5 py-1 rounded-full text-xs border border-[var(--border)] bg-[var(--content)] cursor-pointer">+ Embedded C</button>
+          </div>
+        </div>
+
+        <div>
+          <label for="location" class="block text-xs font-semibold mb-1">Preferred City / Location</label>
+          <input id="location" type="text" placeholder="e.g. Bengaluru, Mumbai, Hyderabad" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] text-sm" />
+        </div>
+
+        <button type="submit" class="w-full py-2.5 px-4 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold text-sm hover:opacity-95 cursor-pointer">
+          Find Jobs &amp; Hiring Organizations
+        </button>
+        <p id="formError" class="hidden text-xs text-[var(--error)] font-medium"></p>
+      </form>
+    </aside>
+
+    <!-- Right Column: Results Dashboard -->
+    <section class="lg:col-span-8 space-y-4 min-w-0">
+      <!-- Empty State -->
+      <div id="emptyState" class="bg-[var(--card)] border border-[var(--card-border)] rounded-xl p-6 sm:p-8 text-center space-y-4">
+        <div class="text-4xl">🎓</div>
+        <h3 class="text-lg font-bold">Select your course or click a Quick Try sample</h3>
+        <p class="text-sm text-[var(--muted-foreground)] max-w-lg mx-auto">
+          This interactive prototype lets you test how education details, skills, and location preferences map to eligible jobs and hiring organizations.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left pt-2">
+          <div class="p-3 rounded-lg border border-[var(--border)] bg-[var(--content)]">
+            <div class="text-xs font-bold text-[var(--primary)] mb-1">1. Available Jobs</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Ranked by match score with salary ranges and exam paths.</p>
+          </div>
+          <div class="p-3 rounded-lg border border-[var(--border)] bg-[var(--content)]">
+            <div class="text-xs font-bold text-[var(--primary)] mb-1">2. Skill Gaps</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Highlights skills you have vs. skills to learn next.</p>
+          </div>
+          <div class="p-3 rounded-lg border border-[var(--border)] bg-[var(--content)]">
+            <div class="text-xs font-bold text-[var(--primary)] mb-1">3. Hiring Orgs</div>
+            <p class="text-xs text-[var(--muted-foreground)]">Companies recruiting for your degree, cutoffs, and locations.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Results -->
+      <div id="resultsWrap" class="hidden space-y-4">
+        <!-- Summary Banner -->
+        <div id="summaryBanner" class="bg-[var(--card)] border border-[var(--card-border)] rounded-xl p-4 sm:p-5 space-y-2"></div>
+
+        <!-- Tabs & Filter Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex gap-2 overflow-x-auto whitespace-nowrap">
+            <button type="button" data-tab="jobs" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">
+              Available Jobs (<span id="jobsCount">0</span>)
+            </button>
+            <button type="button" data-tab="orgs" class="tab-btn px-3.5 py-2 rounded-lg text-xs font-bold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer">
+              Hiring Organizations (<span id="orgsCount">0</span>)
+            </button>
+          </div>
+
+          <div class="flex flex-wrap gap-2 items-center flex-1 sm:flex-initial justify-end">
+            <input id="searchBox" type="search" placeholder="Filter by keyword..." class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs w-full sm:w-48" />
+            <label id="locToggleWrap" class="hidden inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs cursor-pointer">
+              <input id="locOnly" type="checkbox" class="accent-[var(--primary)]" />
+              <span>Location Match</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Lists -->
+        <div id="jobsList" class="space-y-3"></div>
+        <div id="orgsList" class="hidden space-y-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const COURSES = [
+      {
+        id: "btech_cse",
+        name: "B.Tech / B.E. — Computer Science & IT",
+        specializations: ["Software Engineering", "AI & Machine Learning", "Data Science", "Cybersecurity", "Cloud & DevOps"],
+        jobs: [
+          { title: "Software Development Engineer (SDE)", sector: "Private / IT", salary: "₹6 – ₹18 LPA", exp: ["Fresher", "1-3 Years", "3+ Years"], skills: ["Data Structures", "Python", "Java", "SQL", "Git"], exams: ["GATE CS (for PSUs)"], desc: "Design, build, and scale backend services, APIs, and web applications." },
+          { title: "Data Analyst / Junior Data Scientist", sector: "Private / IT", salary: "₹5.5 – ₹14 LPA", exp: ["Fresher", "1-3 Years"], skills: ["Python", "SQL", "Excel", "Statistics"], exams: ["N/A"], desc: "Analyze product and business datasets to build dashboards and predictive models." },
+          { title: "Scientist / Engineer (PSU & Govt)", sector: "PSU / Government", salary: "₹9 – ₹14 LPA", exp: ["Fresher"], skills: ["Data Structures", "Operating Systems", "DBMS", "C++"], exams: ["GATE CS", "ISRO ICRB", "NIC"], desc: "Develop mission-critical software and national digital infrastructure." }
+        ],
+        orgs: [
+          { name: "TCS / Infosys / Wipro", type: "IT Services MNC", industry: "Enterprise IT", roles: ["Systems Engineer", "Digital Specialist"], cutoff: "6.0+ CGPA, no active backlogs", locations: ["Bengaluru", "Hyderabad", "Pune", "Chennai", "Pan-India"] },
+          { name: "Amazon / Microsoft / Google", type: "Product MNC", industry: "Cloud & Consumer Tech", roles: ["SDE-1", "Cloud Support Associate"], cutoff: "Strong DSA & System Design", locations: ["Bengaluru", "Hyderabad", "Gurugram"] },
+          { name: "ISRO / NIC / C-DAC", type: "Government / PSU", industry: "Space & e-Governance", roles: ["Scientist/Engineer SC", "Project Engineer"], cutoff: "65%+ B.Tech + GATE/ICRB", locations: ["Bengaluru", "Delhi NCR", "Pune", "Pan-India"] }
+        ]
+      },
+      {
+        id: "commerce_mba",
+        name: "B.Com / BBA / MBA — Commerce & Management",
+        specializations: ["Finance & Accounting", "Marketing", "Human Resources", "Business Analytics", "Operations"],
+        jobs: [
+          { title: "Financial Analyst / Investment Associate", sector: "Banking & Finance", salary: "₹5 – ₹15 LPA", exp: ["Fresher", "1-3 Years", "3+ Years"], skills: ["Excel", "Financial Modeling", "Accounting", "SQL"], exams: ["CFA", "CAT"], desc: "Build valuation models, track portfolio metrics, and support corporate finance decisions." },
+          { title: "Management Trainee / Business Analyst", sector: "Private / IT", salary: "₹6 – ₹14 LPA", exp: ["Fresher", "1-3 Years"], skills: ["Excel", "Communication", "SQL", "PowerPoint"], exams: ["CAT", "XAT"], desc: "Bridge business stakeholders and delivery teams with process analysis and reporting." },
+          { title: "Probationary Officer (PO) / Grade A", sector: "Banking & Finance", salary: "₹8 – ₹13 LPA", exp: ["Fresher", "1-3 Years"], skills: ["Quantitative Aptitude", "Banking Awareness", "Excel"], exams: ["IBPS PO", "SBI PO", "RBI Grade B"], desc: "Manage retail/corporate banking operations, credit underwriting, and branch leadership." }
+        ],
+        orgs: [
+          { name: "Deloitte / EY / PwC / KPMG", type: "Big 4 Consulting", industry: "Audit, Tax & Advisory", roles: ["Audit Associate", "Risk & Financial Analyst"], cutoff: "60%+ aggregate, strong Excel & communication", locations: ["Mumbai", "Bengaluru", "Gurugram", "Hyderabad"] },
+          { name: "HDFC Bank / ICICI Bank / SBI", type: "Banking", industry: "Financial Services", roles: ["Management Trainee", "Probationary Officer"], cutoff: "Graduate 60%+ / IBPS or campus drive", locations: ["Mumbai", "Delhi NCR", "Pan-India"] },
+          { name: "JPMorgan Chase / Goldman Sachs", type: "Global Investment Bank", industry: "Capital Markets", roles: ["Operations Analyst", "Finance Analyst"], cutoff: "7.0+ CGPA (MBA/B.Com Hons)", locations: ["Mumbai", "Bengaluru", "Hyderabad"] }
+        ]
+      },
+      {
+        id: "btech_ece",
+        name: "B.Tech / B.E. — Electronics & Communication (ECE)",
+        specializations: ["VLSI & Chip Design", "Embedded Systems", "IoT & Robotics", "Telecom Networks"],
+        jobs: [
+          { title: "Embedded Systems Engineer", sector: "Core Engineering", salary: "₹5 – ₹14 LPA", exp: ["Fresher", "1-3 Years", "3+ Years"], skills: ["Embedded C", "Microcontrollers", "RTOS", "Python"], exams: ["GATE EC"], desc: "Develop firmware and device drivers for automotive, IoT, and industrial hardware." },
+          { title: "VLSI Design / Verification Engineer", sector: "Core Engineering", salary: "₹8 – ₹22 LPA", exp: ["Fresher", "1-3 Years"], skills: ["Verilog", "SystemVerilog", "Digital Logic", "MATLAB"], exams: ["GATE EC"], desc: "Design and verify RTL blocks and SoC architectures for semiconductor chips." },
+          { title: "Graduate Engineer Trainee (PSU)", sector: "PSU / Government", salary: "₹9 – ₹15 LPA", exp: ["Fresher"], skills: ["Analog Electronics", "Signal Processing", "Communication Systems"], exams: ["GATE EC", "IES"], desc: "Work on defense electronics, power grids, and telecom infrastructure." }
+        ],
+        orgs: [
+          { name: "Qualcomm / Intel / Texas Instruments", type: "Semiconductor MNC", industry: "Chip Design", roles: ["VLSI Engineer", "Firmware Engineer"], cutoff: "7.5+ CGPA, strong Verilog & Embedded C", locations: ["Bengaluru", "Hyderabad", "Noida"] },
+          { name: "BEL / BHEL / DRDO", type: "PSU / Defense", industry: "Defense & Core", roles: ["Probationary Engineer", "Scientist B"], cutoff: "65%+ & valid GATE EC score", locations: ["Bengaluru", "Hyderabad", "Pan-India"] },
+          { name: "Bosch / Tata Elxsi", type: "Engineering R&D", industry: "Automotive & IoT", roles: ["Embedded Software Engineer"], cutoff: "6.5+ CGPA", locations: ["Bengaluru", "Pune", "Chennai"] }
+        ]
+      },
+      {
+        id: "pharma",
+        name: "B.Pharm / M.Pharm — Pharmacy & Life Sciences",
+        specializations: ["Pharmacology", "Quality Assurance", "Regulatory Affairs", "Clinical Research"],
+        jobs: [
+          { title: "Clinical Research Associate / Pharmacovigilance", sector: "Healthcare & Pharma", salary: "₹4 – ₹10 LPA", exp: ["Fresher", "1-3 Years"], skills: ["Clinical Trials", "Medical Writing", "Excel", "Regulatory Guidelines"], exams: ["GPAT (for M.Pharm)"], desc: "Monitor clinical trial safety data and prepare regulatory adverse-event reports." },
+          { title: "QA / QC Chemist & Production Officer", sector: "Healthcare & Pharma", salary: "₹3.5 – ₹8 LPA", exp: ["Fresher", "1-3 Years", "3+ Years"], skills: ["GMP", "HPLC", "Quality Control", "Documentation"], exams: ["State Drug Inspector Exam"], desc: "Ensure pharmaceutical formulations meet GMP and pharmacopeia quality standards." }
+        ],
+        orgs: [
+          { name: "Sun Pharma / Dr. Reddy's / Cipla", type: "Pharma MNC", industry: "Pharmaceuticals", roles: ["QA Officer", "Production Executive", "R&D Trainee"], cutoff: "60%+ B.Pharm / M.Pharm", locations: ["Hyderabad", "Mumbai", "Ahmedabad", "Pan-India"] },
+          { name: "IQVIA / Parexel", type: "CRO / Clinical Research", industry: "Healthcare Analytics", roles: ["Drug Safety Associate", "Clinical Data Coordinator"], cutoff: "B.Pharm / Life Sciences graduate", locations: ["Bengaluru", "Mumbai", "Hyderabad"] }
+        ]
+      }
+    ];
+
+    const SAMPLES = {
+      btech_cse: { name: "Priya Nair", courseId: "btech_cse", gradYear: "2026", cgpa: "8.6 CGPA", experience: "Fresher", sector: "All", skills: "Python, SQL, Data Structures", location: "Bengaluru" },
+      commerce_mba: { name: "Rohan Mehta", courseId: "commerce_mba", gradYear: "2025", cgpa: "79%", experience: "1-3 Years", sector: "Banking & Finance", skills: "Excel, Financial Modeling, SQL", location: "Mumbai" },
+      btech_ece: { name: "Ananya Verma", courseId: "btech_ece", gradYear: "2026", cgpa: "8.1 CGPA", experience: "Fresher", sector: "All", skills: "Embedded C, Verilog, Python", location: "Hyderabad" },
+      pharma: { name: "Kabir Patel", courseId: "pharma", gradYear: "2026", cgpa: "7.8 CGPA", experience: "Fresher", sector: "Healthcare & Pharma", skills: "GMP, Clinical Trials, Excel", location: "Hyderabad" }
+    };
+
+    const courseEl = document.getElementById("courseId");
+    const specEl = document.getElementById("specialization");
+    const skillsEl = document.getElementById("skills");
+    const formEl = document.getElementById("profileForm");
+    const errorEl = document.getElementById("formError");
+    const emptyEl = document.getElementById("emptyState");
+    const resultsWrap = document.getElementById("resultsWrap");
+    const summaryBanner = document.getElementById("summaryBanner");
+    const jobsList = document.getElementById("jobsList");
+    const orgsList = document.getElementById("orgsList");
+    const jobsCount = document.getElementById("jobsCount");
+    const orgsCount = document.getElementById("orgsCount");
+    const searchBox = document.getElementById("searchBox");
+    const locOnly = document.getElementById("locOnly");
+    const locToggleWrap = document.getElementById("locToggleWrap");
+
+    let currentTab = "jobs";
+    let matchedState = null;
+
+    COURSES.forEach((c) => {
+      const opt = document.createElement("option");
+      opt.value = c.id;
+      opt.textContent = c.name;
+      courseEl.appendChild(opt);
+    });
+
+    function populateSpecs(courseId) {
+      const course = COURSES.find((c) => c.id === courseId);
+      specEl.innerHTML = '<option value="">-- Any specialization --</option>';
+      if (course) {
+        course.specializations.forEach((s) => {
+          const opt = document.createElement("option");
+          opt.value = s;
+          opt.textContent = s;
+          specEl.appendChild(opt);
+        });
+      }
+    }
+
+    function syncChips() {
+      const list = skillsEl.value.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+      document.querySelectorAll("#skillChips .chip").forEach((chip) => {
+        const active = list.includes(chip.dataset.skill.toLowerCase());
+        chip.className = active
+          ? "chip px-2.5 py-1 rounded-full text-xs border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
+          : "chip px-2.5 py-1 rounded-full text-xs border border-[var(--border)] bg-[var(--content)] cursor-pointer";
+      });
+    }
+
+    courseEl.addEventListener("change", () => {
+      populateSpecs(courseEl.value);
+      errorEl.classList.add("hidden");
+    });
+
+    skillsEl.addEventListener("input", syncChips);
+
+    document.getElementById("skillChips").addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      const skill = chip.dataset.skill;
+      const arr = skillsEl.value.split(",").map((s) => s.trim()).filter(Boolean);
+      const idx = arr.findIndex((s) => s.toLowerCase() === skill.toLowerCase());
+      if (idx >= 0) arr.splice(idx, 1);
+      else arr.push(skill);
+      skillsEl.value = arr.join(", ");
+      syncChips();
+    });
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentTab = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach((b) => {
+          const isActive = b.dataset.tab === currentTab;
+          b.className = isActive
+            ? "tab-btn px-3.5 py-2 rounded-lg text-xs font-bold border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
+            : "tab-btn px-3.5 py-2 rounded-lg text-xs font-bold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] cursor-pointer";
+        });
+        jobsList.classList.toggle("hidden", currentTab !== "jobs");
+        orgsList.classList.toggle("hidden", currentTab !== "orgs");
+        locToggleWrap.classList.toggle("hidden", currentTab !== "orgs");
+      });
+    });
+
+    function runMatch() {
+      const course = COURSES.find((c) => c.id === courseEl.value);
+      if (!course) {
+        errorEl.textContent = "Please select a course first.";
+        errorEl.classList.remove("hidden");
+        return;
+      }
+      errorEl.classList.add("hidden");
+
+      const name = document.getElementById("name").value.trim() || "Candidate";
+      const spec = specEl.value;
+      const gradYear = document.getElementById("gradYear").value;
+      const cgpa = document.getElementById("cgpa").value.trim();
+      const exp = document.getElementById("experience").value;
+      const sector = document.getElementById("sector").value;
+      const loc = document.getElementById("location").value.trim().toLowerCase();
+      const userSkills = skillsEl.value.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+
+      let jobs = course.jobs.filter((j) => (sector === "All" || j.sector === sector) && j.exp.includes(exp));
+      let relaxed = false;
+      if (!jobs.length) {
+        relaxed = true;
+        jobs = [...course.jobs];
+      }
+
+      const scoredJobs = jobs.map((j) => {
+        const matched = j.skills.filter((req) => userSkills.some((u) => req.toLowerCase().includes(u) || u.includes(req.toLowerCase())));
+        const missing = j.skills.filter((req) => !matched.includes(req));
+        let score = 50 + (userSkills.length ? Math.round(35 * (matched.length / j.skills.length)) : 15) + (j.exp.includes(exp) ? 10 : 0) + (sector === "All" || j.sector === sector ? 5 : 0);
+        return { ...j, score: Math.min(score, 100), matched, missing };
+      }).sort((a, b) => b.score - a.score);
+
+      const specTokens = spec
+        ? spec.replace(/&|\//g, " ").split(/\s+/).map((t) => t.trim().toLowerCase()).filter((t) => t.length > 1 && t !== "and")
+        : [];
+
+      const orgs = course.orgs.map((o) => {
+        const locMatch = !loc || o.locations.some((l) => l.toLowerCase().includes(loc) || l.toLowerCase().includes("pan-india"));
+        const baseRoles = (o.roles && o.roles.length) ? o.roles : course.jobs.map((j) => j.title);
+        const matchedRoles = specTokens.length
+          ? baseRoles.filter((r) => specTokens.some((t) => r.toLowerCase().includes(t)))
+          : [];
+        const orderedRoles = [...matchedRoles, ...baseRoles.filter((r) => !matchedRoles.includes(r))];
+        return { ...o, roles: orderedRoles, matchedRoles, locMatch };
+      }).sort((a, b) => (Number(b.locMatch) - Number(a.locMatch)) || (b.matchedRoles.length - a.matchedRoles.length));
+
+      matchedState = { name, course, spec, gradYear, cgpa, exp, loc: document.getElementById("location").value.trim() || "Pan-India", relaxed, scoredJobs, orgs };
+      renderDashboard();
+    }
+
+    function renderDashboard() {
+      if (!matchedState) return;
+      emptyEl.classList.add("hidden");
+      resultsWrap.classList.remove("hidden");
+
+      const { name, course, spec, gradYear, cgpa, exp, loc, relaxed, scoredJobs, orgs } = matchedState;
+      const q = searchBox.value.trim().toLowerCase();
+      const onlyLoc = locOnly.checked;
+
+      const filteredJobs = scoredJobs.filter((j) => !q || `${j.title} ${j.sector} ${j.skills.join(" ")}`.toLowerCase().includes(q));
+      const filteredOrgs = orgs.filter((o) => (!onlyLoc || o.locMatch) && (!q || `${o.name} ${o.type} ${o.roles.join(" ")} ${o.locations.join(" ")}`.toLowerCase().includes(q)));
+
+      summaryBanner.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-bold">Career Map for ${name}</h3>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold">${course.name}${spec ? " • " + spec : ""}</span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)]">
+          Class of ${gradYear}${cgpa ? " • Score: " + cgpa : ""} • Experience: ${exp} • Location: ${loc}
+        </p>
+        ${relaxed ? '<p class="text-xs text-[var(--warning)] font-medium">Strict sector/experience filter had no exact match — showing all eligible roles for your course.</p>' : ""}
+      `;
+
+      jobsCount.textContent = filteredJobs.length;
+      orgsCount.textContent = filteredOrgs.length;
+
+      jobsList.innerHTML = filteredJobs.length
+        ? filteredJobs.map((j) => `
+          <article class="bg-[var(--card)] border border-[var(--card-border)] rounded-xl p-4 space-y-2.5">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h4 class="text-sm sm:text-base font-bold">${j.title}</h4>
+                <div class="flex flex-wrap gap-1.5 mt-1 text-xs">
+                  <span class="px-2 py-0.5 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold">${j.sector}</span>
+                  <span class="px-2 py-0.5 rounded-full border border-[var(--border)] font-semibold">${j.salary}</span>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-[var(--content)] border border-[var(--border)] text-[var(--primary)] whitespace-nowrap">${j.score}% Match</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">${j.desc}</p>
+            <div class="flex flex-wrap gap-1.5 text-xs">
+              ${j.matched.map((s) => `<span class="px-2 py-0.5 rounded-full border border-[var(--success)] text-[var(--success)] font-medium">✓ ${s}</span>`).join("")}
+              ${j.missing.map((s) => `<span class="px-2 py-0.5 rounded-full border border-[var(--warning)] text-[var(--warning)] font-medium">+ Learn: ${s}</span>`).join("")}
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)]"><strong>Exams / Certs:</strong> ${j.exams.join(", ")}</div>
+          </article>
+        `).join("")
+        : '<div class="p-6 text-center text-xs text-[var(--muted-foreground)] bg-[var(--card)] border border-[var(--border)] rounded-xl">No jobs match your search filter.</div>';
+
+      orgsList.innerHTML = filteredOrgs.length
+        ? filteredOrgs.map((o) => `
+          <article class="bg-[var(--card)] border border-[var(--card-border)] rounded-xl p-4 space-y-2.5">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div>
+                <h4 class="text-sm sm:text-base font-bold">${o.name}</h4>
+                <div class="flex flex-wrap gap-1.5 mt-1 text-xs">
+                  <span class="px-2 py-0.5 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold">${o.type}</span>
+                  <span class="px-2 py-0.5 rounded-full border border-[var(--border)]">${o.industry}</span>
+                </div>
+              </div>
+              ${o.locMatch ? '<span class="text-xs font-semibold text-[var(--success)]">📍 Location Match</span>' : ""}
+            </div>
+            <div class="flex flex-wrap gap-1.5 text-xs">
+              <span class="font-semibold text-[var(--foreground)] mr-1">Roles Hired:</span>
+              ${o.roles.map((r) => (o.matchedRoles || []).includes(r)
+                ? `<span class="px-2 py-0.5 rounded-md border border-[var(--success)] text-[var(--success)] font-medium">★ ${r}</span>`
+                : `<span class="px-2 py-0.5 rounded-md bg-[var(--content)] border border-[var(--border)]">${r}</span>`
+              ).join("")}
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)]"><strong>Eligibility:</strong> ${o.cutoff}</div>
+            <div class="text-xs text-[var(--muted-foreground)]"><strong>Locations:</strong> ${o.locations.join(", ")}</div>
+          </article>
+        `).join("")
+        : '<div class="p-6 text-center text-xs text-[var(--muted-foreground)] bg-[var(--card)] border border-[var(--border)] rounded-xl">No organizations match your filter.</div>';
+    }
+
+    formEl.addEventListener("submit", (e) => {
+      e.preventDefault();
+      runMatch();
+    });
+
+    searchBox.addEventListener("input", renderDashboard);
+    locOnly.addEventListener("change", renderDashboard);
+
+    document.querySelectorAll("[data-sample]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const s = SAMPLES[btn.dataset.sample];
+        if (!s) return;
+        document.getElementById("name").value = s.name;
+        courseEl.value = s.courseId;
+        populateSpecs(s.courseId);
+        document.getElementById("gradYear").value = s.gradYear;
+        document.getElementById("cgpa").value = s.cgpa;
+        document.getElementById("experience").value = s.experience;
+        document.getElementById("sector").value = s.sector;
+        skillsEl.value = s.skills;
+        document.getElementById("location").value = s.location;
+        syncChips();
+        runMatch();
+      });
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      formEl.reset();
+      populateSpecs("");
+      syncChips();
+      resultsWrap.classList.add("hidden");
+      emptyEl.classList.remove("hidden");
+      matchedState = null;
+    });
+  </script>
+</body>
+</html>
